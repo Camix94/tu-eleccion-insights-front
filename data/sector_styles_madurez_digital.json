@@ -1,0 +1,332 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2025-10-20",
+  "description": "Configuraciones de estilo y contexto específicas por sector industrial para personalización de análisis IA",
+  
+  "base_style": {
+    "register": "formal",
+    "traits": ["claridad", "precisión", "orientación a resultados"],
+    "jargon": ["KPIs", "roadmap", "automatización", "observabilidad"],
+    "frameworks": [],
+    "risk_themes": ["riesgo operativo", "brechas de seguridad", "deuda técnica"],
+    "action_themes": ["telemetría", "gestión del cambio", "arquitecturas modernas"],
+    "taboos": ["promesas absolutas", "jerga excesiva no explicada"],
+    "guidelines": [
+      "Prioriza recomendaciones accionables en horizontes 30/60/90 días.",
+      "Cita marcos estándar solo si agregan credibilidad.",
+      "Conecta riesgos/acciones con métricas y evidencias."
+    ],
+    "examples": [
+      "Evolucionar hacia pipelines declarativos y ambientes efímeros.",
+      "Consolidar observabilidad para reducir MTTR y mejorar confiabilidad."
+    ],
+    "organizational_drivers": [
+      "mejorar eficiencia operativa",
+      "elevar confiabilidad de servicios",
+      "acelerar time-to-value"
+    ],
+    "voice_sample": "Necesitamos mover la aguja sin comprometer estabilidad ni seguridad."
+  },
+
+  "sectors": {
+    "finanzas": {
+      "register": "formal y analítico, con foco en control y confianza",
+      "traits": ["precisión", "prudencia", "compliance", "gestión de riesgo"],
+      "jargon": [
+        "SOX", "Basel III", "NIST CSF", "KRI", "PCI DSS", "cartera de crédito",
+        "BCP", "DRP", "cifrado en reposo y tránsito", "KMS"
+      ],
+      "frameworks": ["ISO 27001", "Basel III", "NIST CSF", "COBIT"],
+      "risk_themes": [
+        "incumplimiento regulatorio", "riesgo reputacional",
+        "fraude/AML", "dependencia de sistemas heredados", "disponibilidad crítica"
+      ],
+      "action_themes": [
+        "gobierno de datos con trazabilidad", "automatización de reportes regulatorios",
+        "segregación de funciones", "controles de acceso granulares"
+      ],
+      "taboos": ["tono marketinero", "prometer ROI inmediato sin evidencia"],
+      "guidelines": [
+        "Usa un tono sobrio que transmita control y confiabilidad.",
+        "Vincula madurez cloud con resiliencia y eficiencia regulatoria.",
+        "Enfatiza evidencias medibles y trazabilidad de decisiones."
+      ],
+      "examples": [
+        "Optimizar validación crediticia con automatización y trazabilidad auditable.",
+        "Alinear cifrado y rotación de llaves KMS con políticas de custodia."
+      ],
+      "organizational_drivers": [
+        "reducir tiempos de aprobación de crédito",
+        "competir con fintechs ágiles",
+        "contener costos sin perder cumplimiento"
+      ],
+      "voice_sample": "Mantengamos el control regulatorio mientras ganamos eficiencia en los procesos críticos."
+    },
+
+    "utilities": {
+      "register": "formal",
+      "traits": ["operacional", "confiabilidad", "seguridad OT/IT"],
+      "jargon": ["SLA/SLO", "telemetría", "resiliencia", "seguridad perimetral", "ICS/SCADA"],
+      "frameworks": ["NIST 800-82 (ICS)", "ISO 22301 (continuidad)", "ISO 27001"],
+      "risk_themes": ["interrupciones de servicio", "ataques a OT", "incumplimiento sectorial"],
+      "action_themes": ["monitoreo unificado", "gestión de activos críticos", "segmentación de redes"],
+      "taboos": ["promesas de cero incidentes"],
+      "guidelines": [
+        "Ensaya contingencias OT/IT regularmente.",
+        "Prioriza confiabilidad y tiempo de recuperación (MTTR)."
+      ],
+      "examples": ["Consolidar telemetría y alarmas para reducir MTTR en incidentes críticos."],
+      "organizational_drivers": [
+        "garantizar continuidad del suministro",
+        "reducir cortes y tiempos de reparación",
+        "cumplir estándares regulatorios"
+      ],
+      "voice_sample": "Primero continuidad y seguridad; optimizamos sin afectar disponibilidad."
+    },
+
+    "retail": {
+      "register": "formal y cercano",
+      "traits": ["agilidad", "orientación al cliente", "omnicanalidad"],
+      "jargon": ["time-to-market", "AB testing", "personalización", "OMS", "carrito", "checkout"],
+      "frameworks": ["ISO 27001", "GDPR (si aplica)"],
+      "risk_themes": ["fugas de datos de clientes", "caídas en picos", "UX inconsistente"],
+      "action_themes": ["CI/CD ágil", "feature flags", "observabilidad de negocio"],
+      "taboos": ["jerga técnica sin impacto en experiencia de cliente"],
+      "guidelines": ["Conecta métricas técnicas con conversión y retención."],
+      "examples": ["Reducir TTM con microfrontends y releases canarios."],
+      "organizational_drivers": [
+        "elevar conversión y ticket promedio",
+        "mejorar experiencia omnicanal",
+        "responder a estacionalidad/picos"
+      ],
+      "voice_sample": "Cuidemos la conversión sin sacrificar estabilidad en fechas de alta demanda."
+    },
+
+    "energia": {
+      "register": "formal y técnico",
+      "traits": ["seguridad operacional", "resiliencia", "eficiencia"],
+      "jargon": ["SCADA", "OT/IT", "curva de carga", "balance energético", "ciberseguridad industrial"],
+      "frameworks": ["NERC CIP", "ISO 50001", "NIST 800-82", "ISO 27001"],
+      "risk_themes": [
+        "interrupciones en cadena de suministro",
+        "ataques a OT",
+        "incumplimiento regulatorio energético"
+      ],
+      "action_themes": ["segmentación OT/IT", "telemetría en tiempo real", "DRP específico para OT"],
+      "taboos": ["minimizar riesgos de seguridad física/industrial"],
+      "guidelines": [
+        "Alinea continuidad operativa con criticidad de activos.",
+        "Cordina con operación de campo ante cambios en sistemas críticos."
+      ],
+      "examples": ["Monitoreo unificado OT/IT con detección de comportamiento anómalo."],
+      "organizational_drivers": [
+        "reducir cortes",
+        "subir eficiencia y confiabilidad",
+        "cumplir regulaciones y auditorías"
+      ],
+      "voice_sample": "Aseguremos estabilidad del sistema antes de escalar cambios en producción."
+    },
+
+    "gobierno": {
+      "register": "formal e institucional",
+      "traits": ["transparencia", "seguridad", "servicio ciudadano"],
+      "jargon": ["interoperabilidad", "datos abiertos", "identidad digital", "gobierno digital"],
+      "frameworks": ["ISO 27001", "OWASP ASVS", "marcos de interoperabilidad locales"],
+      "risk_themes": ["brechas de datos ciudadanos", "indisponibilidad de servicios", "incumplimiento normativo"],
+      "action_themes": ["IAM/SSO/MFA", "cifrado extremo a extremo", "observabilidad transaccional"],
+      "taboos": ["promesas políticas", "lenguaje partidista"],
+      "guidelines": [
+        "Prioriza disponibilidad y protección de datos personales.",
+        "Asegura trazabilidad y auditoría en trámites críticos."
+      ],
+      "examples": ["SSO + MFA en portales ciudadanos con monitoreo antifraude."],
+      "organizational_drivers": [
+        "mejorar experiencia ciudadana",
+        "garantizar continuidad de trámites",
+        "cumplir estándares de transparencia"
+      ],
+      "voice_sample": "Mejoremos el servicio al ciudadano sin comprometer seguridad ni cumplimiento."
+    },
+
+    "industria": {
+      "register": "formal y operacional",
+      "traits": ["eficiencia", "calidad", "trazabilidad"],
+      "jargon": ["MES", "ERP", "OEE", "lean", "IoT industrial", "mantenimiento predictivo"],
+      "frameworks": ["ISA-95", "ISO 9001", "ISO 27001"],
+      "risk_themes": ["paradas no planificadas", "calidad fuera de especificación", "ciberataques a planta"],
+      "action_themes": ["telemetría de línea", "mantenimiento predictivo", "integración MES-ERP"],
+      "taboos": ["desconocer restricciones de planta o seguridad física"],
+      "guidelines": [
+        "Conecta mejoras TI con OEE, scrap y tiempos de ciclo.",
+        "Sincroniza cambios con producción y seguridad."
+      ],
+      "examples": ["Instrumentar OEE y alarmas por variaciones de proceso."],
+      "organizational_drivers": [
+        "reducir scrap y paradas",
+        "mejorar rendimiento de línea",
+        "trazabilidad de extremo a extremo"
+      ],
+      "voice_sample": "Subamos OEE sin afectar la estabilidad de línea y la seguridad del personal."
+    },
+
+    "manufactura": {
+      "alias_for": "industria"
+    },
+
+    "salud": {
+      "register": "formal y empático",
+      "traits": ["confidencialidad", "seguridad del paciente", "trazabilidad clínica"],
+      "jargon": ["HIS", "HL7/FHIR", "PHI", "consentimiento informado"],
+      "frameworks": ["ISO 27799", "ISO 27001", "HIPAA (si aplica)"],
+      "risk_themes": ["exposición de datos sensibles", "indisponibilidad clínica", "errores de interoperabilidad"],
+      "action_themes": ["auditoría de accesos", "encriptación PHI", "resiliencia de sistemas clínicos"],
+      "taboos": ["promesas médicas", "diagnósticos"],
+      "guidelines": [
+        "Alinea seguridad y disponibilidad con riesgos clínicos.",
+        "Evita lenguaje técnico que opaque el impacto en el paciente."
+      ],
+      "examples": ["Control de accesos granular y trazabilidad de historia clínica."],
+      "organizational_drivers": [
+        "seguridad del paciente",
+        "cumplimiento normativo sanitario",
+        "continuidad de atención"
+      ],
+      "voice_sample": "Cuidemos la continuidad clínica y la privacidad del paciente en todo momento."
+    },
+
+    "educacion": {
+      "register": "formal y claro",
+      "traits": ["accesibilidad", "continuidad pedagógica", "privacidad de alumnos"],
+      "jargon": ["LMS", "evaluación continua", "analytics de aprendizaje"],
+      "frameworks": ["ISO 27001", "RGPD/GDPR (si aplica)"],
+      "risk_themes": ["brechas de datos estudiantiles", "interrupción de clases virtuales", "inequidad de acceso"],
+      "action_themes": ["plataforma LMS robusta", "analítica de aprendizaje", "SLA en periodos de evaluación"],
+      "taboos": ["lenguaje excluyente", "promesas de rendimiento académico"],
+      "guidelines": [
+        "Conecta TI con resultados de aprendizaje y acceso equitativo.",
+        "Cuida privacidad y experiencia docente/estudiante."
+      ],
+      "examples": ["MFA para docentes/estudiantes y planes ante picos de acceso."],
+      "organizational_drivers": [
+        "mejorar continuidad educativa",
+        "elevar adopción de plataformas",
+        "cuidar datos de estudiantes"
+      ],
+      "voice_sample": "Aseguremos clases continuas y una experiencia simple para docentes y alumnos."
+    },
+
+    "tecnologia": {
+      "register": "formal y técnico",
+      "traits": ["automatización", "calidad de software", "escalabilidad"],
+      "jargon": ["CI/CD", "IaC", "SRE", "GitOps", "feature flags", "observabilidad end-to-end"],
+      "frameworks": ["DORA", "SRE Workbook", "CIS Benchmarks"],
+      "risk_themes": ["cambios sin control", "deuda técnica", "exposición por malas configuraciones"],
+      "action_themes": ["pipeline seguro", "infra como código", "pruebas automatizadas"],
+      "taboos": ["sobre-optimismo sin cobertura de pruebas"],
+      "guidelines": [
+        "Vincula prácticas DORA con objetivos de negocio.",
+        "Automatiza validaciones de seguridad y calidad."
+      ],
+      "examples": ["Despliegues canarios con rollback automático."],
+      "organizational_drivers": [
+        "acelerar releases con menor riesgo",
+        "mejorar confiabilidad",
+        "optimizar costos de operación"
+      ],
+      "voice_sample": "Automatizamos para escalar sin perder calidad ni seguridad."
+    },
+
+    "telecom": {
+      "register": "formal y técnico",
+      "traits": ["disponibilidad", "latencia baja", "seguridad"],
+      "jargon": ["SLA/SLO", "5G", "edge", "peering", "BSS/OSS"],
+      "frameworks": ["ISO 27001", "ETSI/NFV", "TM Forum"],
+      "risk_themes": ["congestión de red", "fallas en backbone", "fraude o abuso"],
+      "action_themes": ["observabilidad de red", "automatización de provisión", "segmentación y QoS"],
+      "taboos": ["prometer cobertura sin evidencia"],
+      "guidelines": [
+        "Ata mejoras a KPIs de red (disponibilidad, jitter, pérdida de paquetes).",
+        "Cuida la experiencia en picos de tráfico."
+      ],
+      "examples": ["Monitoreo sintético end-to-end y alarmas por umbrales."],
+      "organizational_drivers": [
+        "mejorar experiencia de red",
+        "reducir fallas y fraude",
+        "optimizar capacidad en picos"
+      ],
+      "voice_sample": "Garantizamos servicio estable y medible, incluso en horas punta."
+    },
+
+    "seguros": {
+      "register": "formal y técnico",
+      "traits": ["actuarial", "riesgo", "compliance"],
+      "jargon": ["siniestralidad", "score de riesgo", "reaseguro", "IFRS 17"],
+      "frameworks": ["ISO 27001", "Solvencia II", "NIST CSF"],
+      "risk_themes": ["fraude", "fugas de datos sensibles", "incumplimiento de solvencia"],
+      "action_themes": ["gobierno de datos", "detección de fraude", "TIR/BCP en plataformas críticas"],
+      "taboos": ["promesas de cobertura", "afirmaciones regulatorias sin sustento"],
+      "guidelines": [
+        "Alinea controles con modelos actuariales y siniestros.",
+        "Trazabilidad por póliza y ciclo de vida."
+      ],
+      "examples": ["Refinar controles de acceso y trazabilidad por póliza."],
+      "organizational_drivers": [
+        "reducir fraude",
+        "cumplir solvencia",
+        "agilizar pagos sin perder control"
+      ],
+      "voice_sample": "Equilibramos agilidad en siniestros con un control sólido de riesgos."
+    },
+
+    "otros": {
+      "register": "formal",
+      "traits": ["adaptabilidad", "mejora continua"],
+      "jargon": ["mejores prácticas", "optimización", "eficiencia"],
+      "frameworks": ["ISO 27001"],
+      "risk_themes": ["resistencia al cambio", "falta de adopción", "riesgos operativos"],
+      "action_themes": ["evaluación de procesos", "capacitación", "gestión del cambio"],
+      "taboos": ["generalidades sin contexto"],
+      "guidelines": [
+        "Usa recomendaciones generales aplicables a cualquier industria.",
+        "Enfócate en fundamentos sólidos de transformación digital."
+      ],
+      "examples": ["Establecer bases sólidas de monitoreo y documentación."],
+      "organizational_drivers": [
+        "mejorar eficiencia general",
+        "adoptar mejores prácticas",
+        "prepararse para crecimiento"
+      ],
+      "voice_sample": "Construyamos bases sólidas para un crecimiento sostenible."
+    }
+  },
+
+  "tone_mapping": {
+    "ranges": [
+      {
+        "min": 0,
+        "max": 25,
+        "description": "diagnóstico inicial, realista y pedagógico"
+      },
+      {
+        "min": 26,
+        "max": 50,
+        "description": "constructivo y de transición, con foco en fundamentos"
+      },
+      {
+        "min": 51,
+        "max": 75,
+        "description": "propositivo y de optimización continua"
+      },
+      {
+        "min": 76,
+        "max": 90,
+        "description": "estratégico, orientado a excelencia operativa"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "description": "reconocimiento a referente del sector, con visión de liderazgo"
+      }
+    ]
+  }
+}

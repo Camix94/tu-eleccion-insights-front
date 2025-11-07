@@ -1,0 +1,108 @@
+{
+  "version": "2.0.0",
+  "updated_at": "2025-10-21",
+  "context": "Evaluación del nivel de gestión de ciberseguridad organizacional, enfocada en protección de datos, resiliencia ante amenazas, formación y cumplimiento normativo.",
+  "scale": {
+    "label": "Likert 1–5",
+    "anchors": {
+      "1": "Inexistente / Reactivo",
+      "2": "Inicial / Ad-hoc",
+      "3": "En desarrollo",
+      "4": "Avanzado / Sistemático",
+      "5": "Excelencia / Proactivo"
+    },
+    "normalize_to_100": "((value - 1) / 4) * 100"
+  },
+  "dimensions": [
+    {
+      "id": "proteccion_datos",
+      "name": "Protección de Datos",
+      "weight": 0.22,
+      "questions": [
+        { "id": "pd_q1", "text": "¿Existen políticas claras de protección de datos?", "weight": 0.25 },
+        { "id": "pd_q2", "text": "¿Se realizan auditorías periódicas de seguridad?", "weight": 0.25 },
+        { "id": "pd_q3", "text": "¿El personal recibe formación en protección de datos?", "weight": 0.25 },
+        { "id": "pd_q4", "text": "¿Se gestionan adecuadamente los accesos a información sensible?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "resiliencia_amenazas",
+      "name": "Resiliencia ante Amenazas",
+      "weight": 0.22,
+      "questions": [
+        { "id": "ra_q1", "text": "¿Existen protocolos de respuesta ante incidentes?", "weight": 0.25 },
+        { "id": "ra_q2", "text": "¿Se realizan simulacros de ciberataques?", "weight": 0.25 },
+        { "id": "ra_q3", "text": "¿Se evalúan y actualizan los riesgos periódicamente?", "weight": 0.25 },
+        { "id": "ra_q4", "text": "¿La organización cuenta con planes de recuperación ante desastres digitales?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "formacion_concienciacion",
+      "name": "Formación y Concienciación",
+      "weight": 0.22,
+      "questions": [
+        { "id": "fc_q1", "text": "¿El personal recibe formación continua en ciberseguridad?", "weight": 0.25 },
+        { "id": "fc_q2", "text": "¿Se realizan campañas de concienciación sobre riesgos digitales?", "weight": 0.25 },
+        { "id": "fc_q3", "text": "¿Se fomenta la cultura de reporte de incidentes?", "weight": 0.25 },
+        { "id": "fc_q4", "text": "¿Existen canales accesibles para reportar incidentes?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "cumplimiento_normativo",
+      "name": "Cumplimiento Normativo",
+      "weight": 0.18,
+      "questions": [
+        { "id": "cn_q1", "text": "¿La organización cumple con normativas internacionales de seguridad?", "weight": 0.25 },
+        { "id": "cn_q2", "text": "¿Se actualizan los procedimientos según cambios regulatorios?", "weight": 0.25 },
+        { "id": "cn_q3", "text": "¿Se documentan y comunican los cambios normativos?", "weight": 0.25 },
+        { "id": "cn_q4", "text": "¿Existen responsables claros de cumplimiento normativo?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "gestion_proveedores",
+      "name": "Gestión de Proveedores y Terceros",
+      "weight": 0.16,
+      "questions": [
+        { "id": "gp_q1", "text": "¿Se evalúa la seguridad de proveedores y terceros antes de contratarlos?", "weight": 0.25 },
+        { "id": "gp_q2", "text": "¿Existen acuerdos de nivel de servicio (SLA) que incluyan requisitos de ciberseguridad?", "weight": 0.25 },
+        { "id": "gp_q3", "text": "¿Se monitorean y auditan periódicamente los servicios de terceros?", "weight": 0.25 },
+        { "id": "gp_q4", "text": "¿Se gestionan los accesos y permisos de proveedores externos?", "weight": 0.25 }
+      ]
+    }
+    ],
+  "scoring": {
+    "dimension_score_formula": "sum(question_weight * normalize_to_100(answer))",
+    "global_score_formula": "sum(dimension_weight * dimension_score)",
+    "levels": [
+      { "min": 0, "max": 40, "label": "Básico" },
+      { "min": 41, "max": 60, "label": "En desarrollo" },
+      { "min": 61, "max": 80, "label": "Avanzado" },
+      { "min": 81, "max": 100, "label": "Excelencia" }
+    ]
+  },
+  "recommendations": {
+    "rule_of_thumb": "Identifica las 2 dimensiones más bajas y diseña un plan de mejora de 90 días enfocado en formación y resiliencia digital.",
+    "by_dimension": {
+      "proteccion_datos": [
+        "Actualizar políticas de protección de datos.",
+        "Realizar auditorías de seguridad trimestrales.",
+        "Formar al personal en gestión de accesos."
+      ],
+      "resiliencia_amenazas": [
+        "Implementar simulacros de ciberataques.",
+        "Actualizar planes de recuperación digital.",
+        "Revisar protocolos de respuesta ante incidentes."
+      ],
+      "formacion_concienciacion": [
+        "Diseñar campañas de concienciación digital.",
+        "Establecer canales de reporte accesibles.",
+        "Fomentar la cultura de reporte de incidentes."
+      ],
+      "cumplimiento_normativo": [
+        "Actualizar procedimientos según normativas.",
+        "Designar responsables claros de cumplimiento.",
+        "Documentar y comunicar cambios regulatorios."
+      ]
+    }
+  }
+}

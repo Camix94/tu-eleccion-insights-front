@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2025-10-21",
+  "description": "Configuraciones de estilo y contexto específicas por sector para personalización de análisis de gestión de ciberseguridad organizacional.",
+  "base_style": {
+    "register": "profesional y preventivo",
+    "traits": ["proactividad", "confidencialidad", "resiliencia", "conciencia de riesgos"],
+    "jargon": ["ciberhigiene", "gestión de vulnerabilidades", "phishing", "seguridad de la información"],
+    "frameworks": ["ISO 27001", "NIST", "GDPR"],
+    "risk_themes": ["brechas de seguridad", "ataques de phishing", "fuga de datos", "ransomware"],
+    "action_themes": ["formación en ciberseguridad", "protocolos de respuesta", "auditorías periódicas"],
+    "taboos": ["minimizar riesgos", "falta de formación"],
+    "guidelines": [
+      "Prioriza la formación y concienciación de todo el personal.",
+      "Implementa controles y auditorías periódicas.",
+      "Promueve la cultura de reporte de incidentes."
+    ],
+    "examples": [
+      "Realizar simulacros de phishing trimestrales.",
+      "Establecer protocolos claros de respuesta ante incidentes."
+    ],
+    "organizational_drivers": [
+      "proteger activos digitales",
+      "reducir riesgos de ciberataques",
+      "cumplir normativas internacionales"
+    ],
+    "voice_sample": "La seguridad digital es responsabilidad de todos y requiere atención constante."
+  },
+  "sectors": {
+    "finanzas": {
+      "register": "formal y orientado a cumplimiento",
+      "traits": ["confidencialidad", "cumplimiento regulatorio", "resiliencia"],
+      "jargon": ["fraude financiero", "protección de datos", "auditoría de seguridad"],
+      "frameworks": ["PCI DSS", "ISO 27001"],
+      "risk_themes": ["fraude electrónico", "fuga de datos bancarios"],
+      "action_themes": ["auditorías de seguridad", "formación regulatoria"],
+      "taboos": ["incumplimiento normativo"],
+      "guidelines": ["Cumple estrictamente regulaciones y protege datos sensibles."]
+    },
+    "salud": {
+      "register": "empático y confidencial",
+      "traits": ["protección de datos", "conciencia de riesgos"],
+      "jargon": ["historial clínico digital", "confidencialidad médica"],
+      "frameworks": ["HIPAA", "ISO 27001"],
+      "risk_themes": ["fuga de datos de pacientes"],
+      "action_themes": ["formación en protección de datos", "protocolos de acceso"],
+      "taboos": ["exposición de datos personales"],
+      "guidelines": ["Prioriza la protección de datos sensibles y la formación del personal."]
+    },
+    "educacion": {
+      "register": "preventivo y didáctico",
+      "traits": ["concienciación", "formación"],
+      "jargon": ["ciberbullying", "protección de identidad digital"],
+      "frameworks": ["GDPR", "ISO 27001"],
+      "risk_themes": ["acoso digital", "fuga de datos estudiantiles"],
+      "action_themes": ["campañas de concienciación", "protocolos de seguridad escolar"],
+      "taboos": ["falta de formación digital"],
+      "guidelines": ["Promueve la formación y la protección de la identidad digital."]
+    },
+    "industria": {
+      "register": "operacional y resiliente",
+      "traits": ["protección de procesos", "resiliencia operativa"],
+      "jargon": ["seguridad industrial digital", "protección de SCADA"],
+      "frameworks": ["NIST", "ISO 27001"],
+      "risk_themes": ["ataques a infraestructura crítica"],
+      "action_themes": ["protocolos de seguridad industrial", "auditorías técnicas"],
+      "taboos": ["exposición de sistemas críticos"],
+      "guidelines": ["Protege sistemas críticos y realiza auditorías periódicas."]
+    },
+    "utilities": {
+      "register": "formal y operacional",
+      "traits": ["continuidad del servicio", "resiliencia", "seguridad crítica"],
+      "jargon": ["seguridad OT/IT", "SCADA", "infraestructura crítica", "ciberresiliencia"],
+      "frameworks": ["NIST 800-82", "ISO 27001", "NERC CIP"],
+      "risk_themes": ["ataques a infraestructura crítica", "interrupciones de servicio", "vulnerabilidades OT"],
+      "action_themes": ["segmentación de redes OT/IT", "monitoreo de activos críticos", "planes de contingencia"],
+      "taboos": ["minimizar riesgos de seguridad industrial"],
+      "guidelines": ["Prioriza la continuidad del servicio y la protección de infraestructura crítica."]
+    },
+    "retail": {
+      "register": "comercial y preventivo",
+      "traits": ["protección de datos de clientes", "disponibilidad continua", "confianza digital"],
+      "jargon": ["PCI DSS", "e-commerce seguro", "datos de pago", "fraude digital"],
+      "frameworks": ["PCI DSS", "ISO 27001", "GDPR"],
+      "risk_themes": ["fraude en pagos", "fuga de datos de clientes", "ataques a plataformas de venta"],
+      "action_themes": ["protocolos de pago seguro", "monitoreo de fraudes", "formación en ciberhigiene"],
+      "taboos": ["comprometer datos de clientes"],
+      "guidelines": ["Protege la confianza del cliente y asegura transacciones seguras."]
+    },
+    "energia": {
+      "register": "técnico y de alta criticidad",
+      "traits": ["seguridad operacional", "resiliencia energética", "protección de infraestructura"],
+      "jargon": ["seguridad industrial", "OT cybersecurity", "sistemas SCADA", "ciberdefensa energética"],
+      "frameworks": ["NERC CIP", "NIST 800-82", "ISO 27001", "IEC 62443"],
+      "risk_themes": ["ataques a redes eléctricas", "sabotaje industrial", "vulnerabilidades en sistemas de control"],
+      "action_themes": ["segmentación OT/IT", "monitoreo de comportamiento anómalo", "protocolos de respuesta a incidentes"],
+      "taboos": ["subestimar amenazas a infraestructura crítica"],
+      "guidelines": ["Asegura la continuidad energética y protege sistemas de control industrial."]
+    },
+    "gobierno": {
+      "register": "institucional y de alta seguridad",
+      "traits": ["seguridad nacional", "protección ciudadana", "transparencia segura"],
+      "jargon": ["ciberseguridad gubernamental", "protección de datos ciudadanos", "infraestructura crítica nacional"],
+      "frameworks": ["ISO 27001", "NIST CSF", "marcos nacionales de ciberseguridad"],
+      "risk_themes": ["ataques estatales", "espionaje digital", "comprometimiento de servicios públicos"],
+      "action_themes": ["protocolos de seguridad nacional", "protección de identidad digital", "colaboración interinstitucional"],
+      "taboos": ["exponer información clasificada", "minimizar amenazas estatales"],
+      "guidelines": ["Protege la soberanía digital y asegura servicios públicos críticos."]
+    },
+    "tecnologia": {
+      "register": "técnico especializado y proactivo",
+      "traits": ["seguridad por diseño", "innovación segura", "resiliencia tecnológica"],
+      "jargon": ["DevSecOps", "security by design", "threat modeling", "secure coding"],
+      "frameworks": ["OWASP", "ISO 27001", "NIST CSF", "SAMM"],
+      "risk_themes": ["vulnerabilidades en código", "ataques a la cadena de suministro", "exposición de APIs"],
+      "action_themes": ["integración de seguridad en CI/CD", "análisis de código", "gestión de vulnerabilidades"],
+      "taboos": ["seguridad como afterthought"],
+      "guidelines": ["Integra seguridad desde el diseño y mantiene una postura proactiva ante amenazas."]
+    },
+    "telecom": {
+      "register": "técnico y de alta disponibilidad",
+      "traits": ["seguridad de comunicaciones", "disponibilidad de red", "protección de infraestructura"],
+      "jargon": ["seguridad 5G", "protección de backbone", "ciberseguridad de red", "DDoS"],
+      "frameworks": ["ETSI cybersecurity", "ISO 27001", "NIST CSF"],
+      "risk_themes": ["ataques DDoS", "intercepción de comunicaciones", "comprometimiento de infraestructura de red"],
+      "action_themes": ["monitoreo de tráfico", "protección de enlaces críticos", "respuesta rápida a incidentes"],
+      "taboos": ["comprometer privacidad de comunicaciones"],
+      "guidelines": ["Asegura la integridad y disponibilidad de las comunicaciones."]
+    },
+    "seguros": {
+      "register": "formal y orientado a gestión de riesgos",
+      "traits": ["gestión de riesgos digitales", "protección actuarial", "confiabilidad de datos"],
+      "jargon": ["ciberriesgo", "protección de datos sensibles", "fraude digital", "continuidad de negocio"],
+      "frameworks": ["ISO 27001", "NIST CSF", "Solvencia II"],
+      "risk_themes": ["fraude en seguros", "fuga de datos de asegurados", "manipulación de datos actuariales"],
+      "action_themes": ["detección de fraudes", "protección de datos sensibles", "auditorías de seguridad"],
+      "taboos": ["comprometer confidencialidad de asegurados"],
+      "guidelines": ["Protege datos sensibles y mantiene la integridad de procesos actuariales."]
+    },
+    "otros": {
+      "register": "preventivo y colaborativo",
+      "traits": ["concienciación", "proactividad"],
+      "jargon": ["ciberhigiene", "protección de datos"],
+      "frameworks": ["ISO 27001"],
+      "risk_themes": ["fuga de información", "phishing"],
+      "action_themes": ["formación continua", "protocolos de reporte"],
+      "taboos": ["minimizar riesgos"],
+      "guidelines": ["Promueve la cultura de reporte y la formación continua."]
+    }
+  },
+  "tone_mapping": {
+    "ranges": [
+      {"min": 0, "max": 25, "description": "diagnóstico inicial, preventivo y orientador"},
+      {"min": 26, "max": 50, "description": "constructivo y de mejora, con foco en concienciación"},
+      {"min": 51, "max": 75, "description": "propositivo y de resiliencia organizacional"},
+      {"min": 76, "max": 90, "description": "estratégico, orientado a excelencia en seguridad"},
+      {"min": 91, "max": 100, "description": "reconocimiento a referente en ciberseguridad"}
+    ]
+  }
+}

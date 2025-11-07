@@ -1,0 +1,113 @@
+{
+  "version": "2.0.0",
+  "updated_at": "2025-10-10",
+  "context": "Evaluación de madurez digital en adopción de tecnologías cloud, data y modernización de aplicaciones para empresas que buscan transformarse digitalmente usando Azure y servicios asociados.",
+  "scale": {
+    "label": "Likert 1–5",
+    "anchors": {
+      "1": "Inexistente / Manual",
+      "2": "Inicial / Piloto",
+      "3": "En consolidación",
+      "4": "Avanzado / Estándar",
+      "5": "Optimizado / Escalable"
+    },
+    "normalize_to_100": "((value - 1) / 4) * 100"
+  },
+  "dimensions": [
+    {
+      "id": "modern_apps",
+      "name": "Modern Apps",
+      "weight": 0.22,
+      "questions": [
+        { "id": "ma_q1", "text": "¿Las aplicaciones core están modernizadas o aún monolíticas on-premise?", "weight": 0.25 },
+        { "id": "ma_q2", "text": "¿Los nuevos desarrollos usan arquitecturas basadas en API y microservicios?", "weight": 0.25 },
+        { "id": "ma_q3", "text": "¿Existe pipeline CI/CD con despliegue automatizado en entornos cloud?", "weight": 0.25 },
+        { "id": "ma_q4", "text": "¿Se aprovechan servicios PaaS (App Service, Functions, AKS)?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "data_ai",
+      "name": "Data & AI",
+      "weight": 0.22,
+      "questions": [
+        { "id": "da_q1", "text": "¿Existe repositorio central (Data Lake / Warehouse) gobernado en la nube?", "weight": 0.25 },
+        { "id": "da_q2", "text": "¿Se cuenta con procesos ETL/ELT automatizados (Data Factory / Databricks)?", "weight": 0.25 },
+        { "id": "da_q3", "text": "¿El negocio utiliza dashboards Power BI / Fabric con datos confiables?", "weight": 0.25 },
+        { "id": "da_q4", "text": "¿Se han implementado modelos ML o IA generativa en producción?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "cloud_infra",
+      "name": "Cloud & Infra",
+      "weight": 0.22,
+      "questions": [
+        { "id": "ci_q1", "text": "¿Qué porcentaje de infraestructura se encuentra ya en Azure u otra nube?", "weight": 0.25 },
+        { "id": "ci_q2", "text": "¿Se usa infraestructura como código (Terraform / Bicep)?", "weight": 0.25 },
+        { "id": "ci_q3", "text": "¿Observabilidad centralizada (Logs / Metrics / Alerts)?", "weight": 0.25 },
+        { "id": "ci_q4", "text": "¿Se aplica Zero Trust y seguridad gestionada (Defender for Cloud)?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "integration_automation",
+      "name": "Integration & Automation",
+      "weight": 0.18,
+      "questions": [
+        { "id": "ia_q1", "text": "¿Existen integraciones documentadas entre sistemas internos / externos?", "weight": 0.25 },
+        { "id": "ia_q2", "text": "¿Se usan Logic Apps / Power Automate / API Management para orquestación?", "weight": 0.25 },
+        { "id": "ia_q3", "text": "¿Los procesos de negocio clave están automatizados y monitoreados?", "weight": 0.25 },
+        { "id": "ia_q4", "text": "¿Se exponen APIs seguras con políticas y versionado?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "governance_culture",
+      "name": "Governance & Culture Digital",
+      "weight": 0.16,
+      "questions": [
+        { "id": "gc_q1", "text": "¿Existe plan CAF o roadmap de adopción cloud alineado al negocio?", "weight": 0.25 },
+        { "id": "gc_q2", "text": "¿Se realiza control FinOps (costos, tagging, optimización)?", "weight": 0.25 },
+        { "id": "gc_q3", "text": "¿Formación continua en tecnologías Azure / DevOps / IA?", "weight": 0.25 },
+        { "id": "gc_q4", "text": "¿Se usan OKRs y prácticas ágiles para impulsar la transformación?", "weight": 0.25 }
+      ]
+    }
+  ],
+  "scoring": {
+    "dimension_score_formula": "sum(question_weight * normalize_to_100(answer))",
+    "global_score_formula": "sum(dimension_weight * dimension_score)",
+    "levels": [
+      { "min": 0, "max": 40, "label": "Inicial" },
+      { "min": 41, "max": 60, "label": "En evolución" },
+      { "min": 61, "max": 80, "label": "Integrado" },
+      { "min": 81, "max": 100, "label": "Optimizado" }
+    ]
+  },
+  "recommendations": {
+    "rule_of_thumb": "Identifica las 2 dimensiones más bajas y aplica un plan de 90 días con servicios FC.",
+    "by_dimension": {
+      "modern_apps": [
+        "Migrar monolitos a .NET 8 y microservicios.",
+        "Implementar CI/CD con Azure DevOps.",
+        "Adoptar AKS o App Service para despliegues cloud."
+      ],
+      "data_ai": [
+        "Consolidar Data Lake y Data Factory para automatización de datos.",
+        "Integrar Power BI / Fabric para visibilidad empresarial.",
+        "Explorar modelos IA generativa en Azure OpenAI."
+      ],
+      "cloud_infra": [
+        "Estandarizar IaC (Terraform/Bicep) y monitoring (Defender for Cloud).",
+        "Aplicar Zero Trust y automatizar seguridad.",
+        "Optimizar costos con FinOps y alertas proactivas."
+      ],
+      "integration_automation": [
+        "Centralizar integraciones con API Management.",
+        "Automatizar procesos con Logic Apps / Power Automate.",
+        "Definir gobierno API y telemetría de flujos."
+      ],
+      "governance_culture": [
+        "Formalizar plan CAF y marco FinOps.",
+        "Impulsar formación continua en Azure y DevOps.",
+        "Adoptar modelo producto con OKRs y equipos autónomos."
+      ]
+    }
+  }
+}

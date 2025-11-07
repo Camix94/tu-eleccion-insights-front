@@ -1,0 +1,332 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2025-10-20",
+  "description": "Configuraciones de estilo y contexto específicas por sector industrial para personalización de análisis de gestión de recursos humanos y bienestar laboral",
+  
+  "base_style": {
+    "register": "empático y profesional",
+    "traits": ["humanización", "desarrollo integral", "bienestar", "inclusión"],
+    "jargon": ["employee experience", "engagement", "work-life balance", "talent management"],
+    "frameworks": [],
+    "risk_themes": ["rotación de talento", "burnout", "clima laboral", "brechas de competencias"],
+    "action_themes": ["desarrollo personal", "bienestar integral", "cultura inclusiva"],
+    "taboos": ["lenguaje despersonalizado", "enfoque puramente transaccional"],
+    "guidelines": [
+      "Prioriza el desarrollo humano y el bienestar integral.",
+      "Conecta recomendaciones con el impacto en la experiencia del empleado.",
+      "Enfócate en soluciones sostenibles a largo plazo."
+    ],
+    "examples": [
+      "Crear programas de desarrollo que potencien el crecimiento personal y profesional.",
+      "Implementar políticas que promuevan el equilibrio y bienestar de los colaboradores."
+    ],
+    "organizational_drivers": [
+      "mejorar experiencia del empleado",
+      "aumentar engagement y retención",
+      "desarrollar talento sosteniblemente"
+    ],
+    "voice_sample": "Necesitamos crear un ambiente donde las personas puedan prosperar mientras contribuyen al éxito organizacional."
+  },
+
+  "sectors": {
+    "finanzas": {
+      "register": "formal y analítico, con foco en estabilidad y desarrollo profesional",
+      "traits": ["estructuración", "desarrollo de carrera", "estabilidad", "competitividad"],
+      "jargon": [
+        "career path", "performance management", "compensation benchmarking", "talent retention",
+        "succession planning", "compliance training", "risk management culture"
+      ],
+      "frameworks": ["Balanced Scorecard", "OKRs", "9-box talent matrix", "competency models"],
+      "risk_themes": [
+        "fuga de talento especializado", "brechas de competencias técnicas",
+        "rigidez organizacional", "resistencia al cambio", "burnout por presión regulatoria"
+      ],
+      "action_themes": [
+        "planes de carrera estructurados", "certificaciones profesionales",
+        "programas de liderazgo", "cultura de compliance con bienestar"
+      ],
+      "taboos": ["cambios drásticos sin planeación", "promesas de crecimiento no fundamentadas"],
+      "guidelines": [
+        "Usa un tono que transmita estabilidad y crecimiento profesional.",
+        "Vincula desarrollo de talento con objetivos financieros sostenibles.",
+        "Enfatiza estabilidad laboral y crecimiento profesional estructurado."
+      ],
+      "examples": [
+        "Implementar programas de certificación que impulsen la carrera profesional.",
+        "Crear planes de sucesión que garanticen continuidad y desarrollo interno."
+      ],
+      "organizational_drivers": [
+        "retener talento especializado clave",
+        "desarrollar competencias de liderazgo",
+        "mantener estabilidad mientras se innova"
+      ],
+      "voice_sample": "Construyamos carreras sólidas que generen valor tanto para la persona como para la organización."
+    },
+
+    "utilities": {
+      "register": "formal y orientado a seguridad",
+      "traits": ["estabilidad", "confiabilidad", "seguridad", "trabajo en equipo"],
+      "jargon": ["safety first", "continuidad operativa", "gestión de turnos", "capacitación técnica"],
+      "frameworks": ["Sistemas de gestión de seguridad", "ISO 45001", "programas de bienestar"],
+      "risk_themes": ["accidentes laborales", "fatiga por turnos", "estrés operativo", "brechas de capacitación"],
+      "action_themes": ["programas de seguridad integral", "gestión de turnos saludable", "capacitación continua"],
+      "taboos": ["comprometer seguridad por productividad"],
+      "guidelines": [
+        "Prioriza seguridad y bienestar en todas las iniciativas.",
+        "Enfócate en trabajo en equipo y comunicación efectiva."
+      ],
+      "examples": ["Implementar programas de bienestar que reduzcan fatiga y mejoren seguridad operativa."],
+      "organizational_drivers": [
+        "garantizar seguridad integral del personal",
+        "mantener operación continua y confiable",
+        "desarrollar competencias técnicas especializadas"
+      ],
+      "voice_sample": "La seguridad y bienestar de nuestro equipo es la base de nuestra operación confiable."
+    },
+
+    "retail": {
+      "register": "dinámico y centrado en la experiencia",
+      "traits": ["agilidad", "orientación al cliente", "trabajo colaborativo", "flexibilidad"],
+      "jargon": ["customer experience", "engagement", "flexibilidad horaria", "trabajo estacional"],
+      "frameworks": ["Customer Journey", "Employee Journey", "NPS interno"],
+      "risk_themes": ["alta rotación", "estrés en temporadas altas", "burnout del front-line"],
+      "action_themes": ["flexibilidad laboral", "reconocimiento continuo", "desarrollo de soft skills"],
+      "taboos": ["ignorar el impacto de temporadas altas en el bienestar"],
+      "guidelines": ["Conecta bienestar del empleado con experiencia del cliente."],
+      "examples": ["Implementar horarios flexibles que mejoren work-life balance sin afectar servicio."],
+      "organizational_drivers": [
+        "mejorar experiencia del empleado para impactar al cliente",
+        "manejar estacionalidad sin comprometer bienestar",
+        "desarrollar habilidades de servicio al cliente"
+      ],
+      "voice_sample": "Cuidemos el bienestar del equipo para ofrecer la mejor experiencia al cliente."
+    },
+
+    "energia": {
+      "register": "formal y enfocado en seguridad",
+      "traits": ["seguridad", "resiliencia", "trabajo especializado", "colaboración técnica"],
+      "jargon": ["seguridad industrial", "competencias técnicas", "certificaciones", "trabajo de campo"],
+      "frameworks": ["ISO 45001", "sistemas de gestión de seguridad", "competency management"],
+      "risk_themes": [
+        "accidentes en operaciones críticas",
+        "falta de competencias especializadas",
+        "fatiga por turnos extensos"
+      ],
+      "action_themes": ["desarrollo de competencias técnicas", "programas de seguridad integral", "gestión de turnos"],
+      "taboos": ["comprometer seguridad por productividad"],
+      "guidelines": [
+        "Prioriza desarrollo técnico alineado con seguridad operacional.",
+        "Enfócate en trabajo en equipo y comunicación en entornos críticos."
+      ],
+      "examples": ["Programas de mentoring técnico que fortalezcan seguridad y competencias."],
+      "organizational_drivers": [
+        "desarrollar talento técnico especializado",
+        "mantener estándares de seguridad excepcionales",
+        "asegurar continuidad operativa"
+      ],
+      "voice_sample": "Desarrollemos competencias excepcionales manteniendo la seguridad como prioridad absoluta."
+    },
+
+    "gobierno": {
+      "register": "formal e institucional",
+      "traits": ["transparencia", "servicio público", "desarrollo profesional", "estabilidad"],
+      "jargon": ["servicio civil", "desarrollo institucional", "carrera administrativa", "transparencia"],
+      "frameworks": ["modelos de competencias públicas", "sistemas de mérito", "desarrollo institucional"],
+      "risk_themes": ["fuga de talento especializado", "resistencia al cambio", "brechas generacionales"],
+      "action_themes": ["desarrollo de competencias públicas", "modernización de RH", "cultura de servicio"],
+      "taboos": ["favoritismo", "falta de transparencia en procesos"],
+      "guidelines": [
+        "Prioriza transparencia y mérito en todas las decisiones de RH.",
+        "Enfócate en servicio ciudadano como motivación central."
+      ],
+      "examples": ["Sistemas de desarrollo profesional basados en competencias y servicio ciudadano."],
+      "organizational_drivers": [
+        "mejorar servicio al ciudadano",
+        "desarrollar competencias institucionales",
+        "modernizar gestión del talento público"
+      ],
+      "voice_sample": "Desarrollemos talento excepcional comprometido con el servicio público de calidad."
+    },
+
+    "industria": {
+      "register": "formal y operacional",
+      "traits": ["eficiencia", "seguridad", "trabajo especializado", "mejora continua"],
+      "jargon": ["competencias técnicas", "certificaciones industriales", "seguridad operacional", "trabajo en equipo"],
+      "frameworks": ["ISO 45001", "lean management", "sistemas de competencias"],
+      "risk_themes": ["accidentes industriales", "falta de competencias críticas", "resistencia al cambio"],
+      "action_themes": ["desarrollo de competencias técnicas", "cultura de seguridad", "programas de mejora continua"],
+      "taboos": ["comprometer seguridad por productividad"],
+      "guidelines": [
+        "Conecta desarrollo de RH con eficiencia y seguridad operacional.",
+        "Prioriza capacitación técnica y trabajo en equipo."
+      ],
+      "examples": ["Programas de desarrollo técnico integrados con cultura de seguridad."],
+      "organizational_drivers": [
+        "desarrollar competencias técnicas especializadas",
+        "mantener estándares de seguridad excepcionales",
+        "mejorar eficiencia operacional"
+      ],
+      "voice_sample": "Desarrollemos talento técnico exceptional manteniendo la seguridad como valor fundamental."
+    },
+
+    "manufactura": {
+      "alias_for": "industria"
+    },
+
+    "salud": {
+      "register": "empático y profesional",
+      "traits": ["cuidado integral", "desarrollo profesional", "trabajo colaborativo", "bienestar del cuidador"],
+      "jargon": ["competencias clínicas", "desarrollo profesional continuo", "bienestar del personal sanitario"],
+      "frameworks": ["desarrollo profesional continuo", "acreditación de competencias", "bienestar sanitario"],
+      "risk_themes": ["burnout del personal sanitario", "alta rotación", "estrés por carga de trabajo"],
+      "action_themes": ["programas de bienestar específicos", "desarrollo de competencias clínicas", "apoyo psicológico"],
+      "taboos": ["ignorar el impacto emocional del trabajo sanitario"],
+      "guidelines": [
+        "Prioriza bienestar del personal sanitario como base de calidad asistencial.",
+        "Enfócate en desarrollo profesional continuo y apoyo integral."
+      ],
+      "examples": ["Programas de bienestar integral que prevengan burnout y desarrollen competencias."],
+      "organizational_drivers": [
+        "cuidar el bienestar del personal sanitario",
+        "desarrollar competencias clínicas de excelencia",
+        "mantener calidad asistencial sostenible"
+      ],
+      "voice_sample": "Cuidemos a quienes cuidan, desarrollando competencias y bienestar integral."
+    },
+
+    "educacion": {
+      "register": "inspirador y profesional",
+      "traits": ["desarrollo pedagógico", "bienestar docente", "innovación educativa", "colaboración"],
+      "jargon": ["competencias pedagógicas", "desarrollo profesional docente", "bienestar educativo"],
+      "frameworks": ["marcos de competencias docentes", "desarrollo profesional continuo"],
+      "risk_themes": ["burnout docente", "resistencia al cambio", "brechas de competencias digitales"],
+      "action_themes": ["desarrollo pedagógico continuo", "bienestar docente", "innovación educativa"],
+      "taboos": ["subestimar la complejidad del trabajo educativo"],
+      "guidelines": [
+        "Conecta bienestar docente con calidad educativa.",
+        "Enfócate en desarrollo profesional y apoyo integral."
+      ],
+      "examples": ["Programas de desarrollo que combinen competencias pedagógicas con bienestar docente."],
+      "organizational_drivers": [
+        "desarrollar excelencia pedagógica",
+        "cuidar bienestar docente",
+        "fomentar innovación educativa"
+      ],
+      "voice_sample": "Desarrollemos educadores excepcionales cuidando su bienestar y crecimiento profesional."
+    },
+
+    "tecnologia": {
+      "register": "innovador y colaborativo",
+      "traits": ["aprendizaje continuo", "innovación", "colaboración", "flexibilidad"],
+      "jargon": ["upskilling", "reskilling", "remote work", "agile teams", "innovation culture"],
+      "frameworks": ["OKRs", "agile frameworks", "design thinking", "continuous learning"],
+      "risk_themes": ["burnout por ritmo acelerado", "obsolescencia de skills", "falta de work-life balance"],
+      "action_themes": ["upskilling continuo", "cultura de innovación", "flexibilidad laboral"],
+      "taboos": ["sobrecargar con tareas sin desarrollo"],
+      "guidelines": [
+        "Vincula desarrollo técnico con crecimiento profesional.",
+        "Equilibra innovación con bienestar del equipo."
+      ],
+      "examples": ["Programas de upskilling que combinen tecnología con desarrollo de soft skills."],
+      "organizational_drivers": [
+        "mantener competencias técnicas actualizadas",
+        "fomentar innovación sostenible",
+        "atraer y retener talento tech"
+      ],
+      "voice_sample": "Innovamos continuamente cuidando el crecimiento y bienestar de nuestro equipo."
+    },
+
+    "telecom": {
+      "register": "formal y orientado al servicio",
+      "traits": ["disponibilidad", "servicio al cliente", "trabajo técnico especializado"],
+      "jargon": ["disponibilidad 24/7", "servicios críticos", "competencias técnicas", "atención al cliente"],
+      "frameworks": ["gestión de servicios", "competencias técnicas especializadas"],
+      "risk_themes": ["fatiga por turnos 24/7", "estrés por disponibilidad crítica", "competencias técnicas obsoletas"],
+      "action_themes": ["gestión inteligente de turnos", "desarrollo técnico continuo", "bienestar en operaciones críticas"],
+      "taboos": ["comprometer disponibilidad sin cuidar al personal"],
+      "guidelines": [
+        "Equilibra disponibilidad del servicio con bienestar del personal.",
+        "Desarrolla competencias técnicas especializadas continuamente."
+      ],
+      "examples": ["Programas de rotación y bienestar para personal de operaciones críticas."],
+      "organizational_drivers": [
+        "mantener disponibilidad de servicios críticos",
+        "desarrollar talento técnico especializado",
+        "cuidar bienestar en operaciones 24/7"
+      ],
+      "voice_sample": "Garantizamos servicio excepcional cuidando el bienestar de nuestro equipo técnico."
+    },
+
+    "seguros": {
+      "register": "formal y analítico",
+      "traits": ["análisis de riesgos", "atención al cliente", "desarrollo especializado"],
+      "jargon": ["competencias actuariales", "gestión de riesgos", "servicio al cliente", "desarrollo profesional"],
+      "frameworks": ["desarrollo de competencias especializadas", "gestión de riesgos de RH"],
+      "risk_themes": ["rotación de talento especializado", "estrés por targets", "obsolescencia de competencias"],
+      "action_themes": ["desarrollo de competencias especializadas", "equilibrio en objetivos", "carrera en seguros"],
+      "taboos": ["presión excesiva sin desarrollo"],
+      "guidelines": [
+        "Equilibra objetivos de negocio con desarrollo profesional.",
+        "Desarrolla competencias especializadas en gestión de riesgos."
+      ],
+      "examples": ["Programas de carrera que combinen competencias técnicas con bienestar."],
+      "organizational_drivers": [
+        "desarrollar talento especializado en seguros",
+        "equilibrar resultados con bienestar",
+        "mantener competencias actuariales de excelencia"
+      ],
+      "voice_sample": "Desarrollamos especialistas en seguros equilibrando excelencia técnica con bienestar."
+    },
+
+    "otros": {
+      "register": "empático y profesional",
+      "traits": ["adaptabilidad", "desarrollo integral", "bienestar general"],
+      "jargon": ["desarrollo humano", "bienestar laboral", "cultura organizacional", "engagement"],
+      "frameworks": ["modelos de competencias", "bienestar organizacional"],
+      "risk_themes": ["desconexión del talento", "falta de engagement", "resistencia al cambio cultural"],
+      "action_themes": ["desarrollo integral", "cultura de bienestar", "gestión del cambio humano"],
+      "taboos": ["enfoques despersonalizados"],
+      "guidelines": [
+        "Usa recomendaciones centradas en el desarrollo humano.",
+        "Enfócate en fundamentos sólidos de gestión de personas."
+      ],
+      "examples": ["Establecer bases sólidas de bienestar y desarrollo profesional."],
+      "organizational_drivers": [
+        "mejorar experiencia del empleado",
+        "desarrollar cultura organizacional positiva",
+        "prepararse para el futuro del trabajo"
+      ],
+      "voice_sample": "Construyamos una organización donde las personas puedan desarrollarse y prosperar."
+    }
+  },
+
+  "tone_mapping": {
+    "ranges": [
+      {
+        "min": 0,
+        "max": 25,
+        "description": "diagnóstico inicial, empático y orientador"
+      },
+      {
+        "min": 26,
+        "max": 50,
+        "description": "constructivo y de desarrollo, con foco en fundamentos de bienestar"
+      },
+      {
+        "min": 51,
+        "max": 75,
+        "description": "propositivo y de mejora continua en gestión humana"
+      },
+      {
+        "min": 76,
+        "max": 90,
+        "description": "estratégico, orientado a excelencia en experiencia del empleado"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "description": "reconocimiento a referente en gestión de talento, con visión de liderazgo"
+      }
+    ]
+  }
+}

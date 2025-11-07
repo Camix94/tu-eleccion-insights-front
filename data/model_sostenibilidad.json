@@ -1,0 +1,108 @@
+{
+  "version": "2.0.0",
+  "updated_at": "2025-10-21",
+  "context": "Evaluación del nivel de gestión de sostenibilidad y responsabilidad social corporativa, enfocada en impacto ambiental, social y gobernanza ética.",
+  "scale": {
+    "label": "Likert 1–5",
+    "anchors": {
+      "1": "Inexistente / Reactivo",
+      "2": "Inicial / Ad-hoc",
+      "3": "En desarrollo",
+      "4": "Avanzado / Sistemático",
+      "5": "Excelencia / Proactivo"
+    },
+    "normalize_to_100": "((value - 1) / 4) * 100"
+  },
+  "dimensions": [
+    {
+      "id": "impacto_ambiental",
+      "name": "Impacto Ambiental",
+  "weight": 0.22,
+      "questions": [
+        { "id": "ia_q1", "text": "¿Existen políticas claras de gestión ambiental?", "weight": 0.25 },
+        { "id": "ia_q2", "text": "¿Se mide y reduce la huella de carbono?", "weight": 0.25 },
+        { "id": "ia_q3", "text": "¿Se promueve la economía circular?", "weight": 0.25 },
+        { "id": "ia_q4", "text": "¿Se gestionan adecuadamente los residuos?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "impacto_social",
+      "name": "Impacto Social",
+  "weight": 0.22,
+      "questions": [
+        { "id": "is_q1", "text": "¿Existen programas de inclusión y diversidad?", "weight": 0.25 },
+        { "id": "is_q2", "text": "¿Se promueve el voluntariado corporativo?", "weight": 0.25 },
+        { "id": "is_q3", "text": "¿Se mide el impacto social de las acciones?", "weight": 0.25 },
+        { "id": "is_q4", "text": "¿Se fomenta la innovación responsable?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "gobernanza_etica",
+      "name": "Gobernanza Ética",
+  "weight": 0.22,
+      "questions": [
+        { "id": "ge_q1", "text": "¿Existen políticas claras de ética y transparencia?", "weight": 0.25 },
+        { "id": "ge_q2", "text": "¿Se reportan y comunican acciones de RSC?", "weight": 0.25 },
+        { "id": "ge_q3", "text": "¿Se cumplen estándares internacionales de gobernanza?", "weight": 0.25 },
+        { "id": "ge_q4", "text": "¿Se promueve la participación de grupos de interés?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "innovacion_sostenible",
+      "name": "Innovación Sostenible",
+  "weight": 0.18,
+      "questions": [
+        { "id": "isost_q1", "text": "¿Se desarrollan productos o servicios sostenibles?", "weight": 0.25 },
+        { "id": "isost_q2", "text": "¿Se fomenta la investigación en sostenibilidad?", "weight": 0.25 },
+        { "id": "isost_q3", "text": "¿Se promueve la colaboración con actores externos?", "weight": 0.25 },
+        { "id": "isost_q4", "text": "¿Se reconocen y premian iniciativas sostenibles?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "gestion_transparencia",
+      "name": "Gestión y Transparencia",
+  "weight": 0.16,
+      "questions": [
+        { "id": "gt_q1", "text": "¿Se publican informes de sostenibilidad de manera regular?", "weight": 0.25 },
+        { "id": "gt_q2", "text": "¿Existen mecanismos de control y auditoría de prácticas sostenibles?", "weight": 0.25 },
+        { "id": "gt_q3", "text": "¿Se involucra a los grupos de interés en la toma de decisiones sostenibles?", "weight": 0.25 },
+        { "id": "gt_q4", "text": "¿Se promueve la transparencia en la gestión de recursos?", "weight": 0.25 }
+      ]
+    }
+  ],
+  "scoring": {
+    "dimension_score_formula": "sum(question_weight * normalize_to_100(answer))",
+    "global_score_formula": "sum(dimension_weight * dimension_score)",
+    "levels": [
+      { "min": 0, "max": 40, "label": "Básico" },
+      { "min": 41, "max": 60, "label": "En desarrollo" },
+      { "min": 61, "max": 80, "label": "Avanzado" },
+      { "min": 81, "max": 100, "label": "Excelencia" }
+    ]
+  },
+  "recommendations": {
+    "rule_of_thumb": "Identifica las 2 dimensiones más bajas y diseña un plan de mejora de 90 días enfocado en impacto ambiental y social.",
+    "by_dimension": {
+      "impacto_ambiental": [
+        "Actualizar políticas de gestión ambiental.",
+        "Medir y reducir la huella de carbono.",
+        "Promover la economía circular."
+      ],
+      "impacto_social": [
+        "Diseñar programas de inclusión y diversidad.",
+        "Fomentar el voluntariado corporativo.",
+        "Medir el impacto social de las acciones."
+      ],
+      "gobernanza_etica": [
+        "Actualizar políticas de ética y transparencia.",
+        "Reportar y comunicar acciones de RSC.",
+        "Cumplir estándares internacionales de gobernanza."
+      ],
+      "innovacion_sostenible": [
+        "Desarrollar productos sostenibles.",
+        "Fomentar la investigación en sostenibilidad.",
+        "Reconocer iniciativas sostenibles."
+      ]
+    }
+  }
+}

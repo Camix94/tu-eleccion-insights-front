@@ -1,0 +1,113 @@
+{
+  "version": "2.0.0",
+  "updated_at": "2025-10-20",
+  "context": "Evaluación del nivel de gestión de recursos humanos enfocada en el bienestar integral de los trabajadores, cultura organizacional, desarrollo del talento y prácticas de trabajo sostenibles.",
+  "scale": {
+    "label": "Likert 1–5",
+    "anchors": {
+      "1": "Inexistente / Reactivo",
+      "2": "Inicial / Ad-hoc",
+      "3": "En desarrollo",
+      "4": "Avanzado / Sistemático",
+      "5": "Excelencia / Proactivo"
+    },
+    "normalize_to_100": "((value - 1) / 4) * 100"
+  },
+  "dimensions": [
+    {
+      "id": "bienestar_laboral",
+      "name": "Bienestar y Calidad de Vida",
+      "weight": 0.22,
+      "questions": [
+        { "id": "bl_q1", "text": "¿Existen programas estructurados de bienestar físico y mental para empleados?", "weight": 0.25 },
+        { "id": "bl_q2", "text": "¿Se promueve activamente el equilibrio trabajo-vida personal?", "weight": 0.25 },
+        { "id": "bl_q3", "text": "¿Hay espacios y políticas que fomentan la salud en el trabajo?", "weight": 0.25 },
+        { "id": "bl_q4", "text": "¿Se mide y gestiona el estrés laboral y burnout de manera proactiva?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "desarrollo_talento",
+      "name": "Desarrollo y Crecimiento",
+      "weight": 0.22,
+      "questions": [
+        { "id": "dt_q1", "text": "¿Existe un plan estructurado de carrera y desarrollo profesional?", "weight": 0.25 },
+        { "id": "dt_q2", "text": "¿Se ofrecen programas continuos de capacitación y upskilling?", "weight": 0.25 },
+        { "id": "dt_q3", "text": "¿Hay mentoring y coaching formal para el crecimiento del empleado?", "weight": 0.25 },
+        { "id": "dt_q4", "text": "¿Se reconocen y recompensan los logros y contribuciones?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "cultura_inclusion",
+      "name": "Cultura e Inclusión",
+      "weight": 0.22,
+      "questions": [
+        { "id": "ci_q1", "text": "¿Qué tan inclusiva y diversa es la cultura organizacional?", "weight": 0.25 },
+        { "id": "ci_q2", "text": "¿Se fomenta la comunicación abierta y participación de todos?", "weight": 0.25 },
+        { "id": "ci_q3", "text": "¿Existen valores claros y se viven en el día a día?", "weight": 0.25 },
+        { "id": "ci_q4", "text": "¿Se previene y gestiona efectivamente el acoso y discriminación?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "compensacion_beneficios",
+      "name": "Compensación y Beneficios",
+      "weight": 0.18,
+      "questions": [
+        { "id": "cb_q1", "text": "¿La compensación es justa y competitiva en el mercado?", "weight": 0.25 },
+        { "id": "cb_q2", "text": "¿Se ofrecen beneficios integrales que agregan valor al empleado?", "weight": 0.25 },
+        { "id": "cb_q3", "text": "¿Existe transparencia en los criterios de compensación?", "weight": 0.25 },
+        { "id": "cb_q4", "text": "¿Se ajustan las compensaciones de manera regular y justa?", "weight": 0.25 }
+      ]
+    },
+    {
+      "id": "liderazgo_gestion",
+      "name": "Liderazgo y Gestión",
+      "weight": 0.16,
+      "questions": [
+        { "id": "lg_q1", "text": "¿Los líderes demuestran competencias en gestión de personas?", "weight": 0.25 },
+        { "id": "lg_q2", "text": "¿Existe feedback regular y constructivo entre líderes y equipos?", "weight": 0.25 },
+        { "id": "lg_q3", "text": "¿Se promueve un estilo de liderazgo empático y colaborativo?", "weight": 0.25 },
+        { "id": "lg_q4", "text": "¿Se miden y desarrollan las habilidades de liderazgo continuamente?", "weight": 0.25 }
+      ]
+    }
+  ],
+  "scoring": {
+    "dimension_score_formula": "sum(question_weight * normalize_to_100(answer))",
+    "global_score_formula": "sum(dimension_weight * dimension_score)",
+    "levels": [
+      { "min": 0, "max": 40, "label": "Básico" },
+      { "min": 41, "max": 60, "label": "En desarrollo" },
+      { "min": 61, "max": 80, "label": "Avanzado" },
+      { "min": 81, "max": 100, "label": "Excelencia" }
+    ]
+  },
+  "recommendations": {
+    "rule_of_thumb": "Identifica las 2 dimensiones más bajas y diseña un plan de mejora de 90 días con enfoque en bienestar integral del empleado.",
+    "by_dimension": {
+      "bienestar_laboral": [
+        "Implementar programa integral de bienestar físico y mental.",
+        "Establecer políticas claras de work-life balance.",
+        "Crear espacios y ambientes de trabajo saludables."
+      ],
+      "desarrollo_talento": [
+        "Diseñar planes de carrera individualizados y transparentes.",
+        "Implementar programas continuos de upskilling y reskilling.",
+        "Establecer sistemas de mentoring y coaching formal."
+      ],
+      "cultura_inclusion": [
+        "Desarrollar estrategia integral de diversidad e inclusión.",
+        "Fomentar comunicación abierta y participativa en todos los niveles.",
+        "Fortalecer y vivir los valores organizacionales diariamente."
+      ],
+      "compensacion_beneficios": [
+        "Realizar benchmarking salarial y ajustar compensaciones.",
+        "Diversificar portafolio de beneficios según necesidades del empleado.",
+        "Implementar transparencia en criterios de compensación."
+      ],
+      "liderazgo_gestion": [
+        "Desarrollar competencias de liderazgo empático y colaborativo.",
+        "Establecer sistemas de feedback continuo y constructivo.",
+        "Implementar programas de desarrollo de habilidades directivas."
+      ]
+    }
+  }
+}

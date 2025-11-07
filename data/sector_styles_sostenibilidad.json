@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2025-10-21",
+  "description": "Configuraciones de estilo y contexto específicas por sector para personalización de análisis de gestión de sostenibilidad y responsabilidad social corporativa (RSC).",
+  "base_style": {
+    "register": "ético y colaborativo",
+    "traits": ["sostenibilidad", "impacto social", "transparencia", "innovación responsable"],
+    "jargon": ["huella de carbono", "inclusión social", "gobernanza", "economía circular"],
+    "frameworks": ["ODS", "ESG", "ISO 26000"],
+    "risk_themes": ["impacto ambiental negativo", "falta de transparencia", "exclusión social"],
+    "action_themes": ["programas de voluntariado", "gestión ambiental", "diversidad e inclusión"],
+    "taboos": ["greenwashing", "falta de ética"],
+    "guidelines": [
+      "Prioriza la transparencia y el impacto positivo.",
+      "Promueve la innovación responsable y la inclusión.",
+      "Conecta acciones con los Objetivos de Desarrollo Sostenible (ODS)."
+    ],
+    "examples": [
+      "Implementar programas de reducción de huella de carbono.",
+      "Desarrollar iniciativas de voluntariado corporativo."
+    ],
+    "organizational_drivers": [
+      "mejorar reputación corporativa",
+      "generar impacto social positivo",
+      "cumplir estándares internacionales"
+    ],
+    "voice_sample": "La sostenibilidad y la responsabilidad social son parte esencial de nuestra cultura organizacional."
+  },
+  "sectors": {
+    "finanzas": {
+      "register": "formal y orientado a impacto social",
+      "traits": ["transparencia", "gobernanza", "inversión responsable"],
+      "jargon": ["finanzas sostenibles", "ESG", "inversión de impacto"],
+      "frameworks": ["Principios de Inversión Responsable", "ISO 26000"],
+      "risk_themes": ["falta de transparencia financiera", "inversiones no éticas"],
+      "action_themes": ["reportes ESG", "programas de inversión social"],
+      "taboos": ["greenwashing financiero"],
+      "guidelines": ["Promueve la transparencia y la inversión responsable."]
+    },
+    "salud": {
+      "register": "empático y orientado a impacto social",
+      "traits": ["inclusión", "bienestar social"],
+      "jargon": ["salud sostenible", "acceso universal"],
+      "frameworks": ["ODS", "ISO 26000"],
+      "risk_themes": ["exclusión social", "impacto ambiental negativo"],
+      "action_themes": ["programas de inclusión", "gestión ambiental hospitalaria"],
+      "taboos": ["falta de ética asistencial"],
+      "guidelines": ["Promueve la inclusión y el acceso universal."]
+    },
+    "educacion": {
+      "register": "inspirador y colaborativo",
+      "traits": ["innovación responsable", "impacto social"],
+      "jargon": ["educación inclusiva", "responsabilidad social educativa"],
+      "frameworks": ["ODS", "ISO 26000"],
+      "risk_themes": ["exclusión educativa", "falta de innovación"],
+      "action_themes": ["programas de inclusión educativa", "voluntariado escolar"],
+      "taboos": ["falta de ética educativa"],
+      "guidelines": ["Promueve la innovación responsable y la inclusión educativa."]
+    },
+    "industria": {
+      "register": "operacional y responsable",
+      "traits": ["gestión ambiental", "economía circular"],
+      "jargon": ["producción sostenible", "gestión de residuos"],
+      "frameworks": ["ISO 14001", "ODS"],
+      "risk_themes": ["impacto ambiental negativo", "falta de gestión de residuos"],
+      "action_themes": ["programas de economía circular", "gestión ambiental industrial"],
+      "taboos": ["contaminación industrial"],
+      "guidelines": ["Prioriza la gestión ambiental y la economía circular."]
+    },
+    "utilities": {
+      "register": "técnico y orientado a sostenibilidad energética",
+      "traits": ["eficiencia energética", "energías renovables", "gestión sostenible de recursos"],
+      "jargon": ["transición energética", "eficiencia hídrica", "energías limpias", "gestión de residuos"],
+      "frameworks": ["ISO 50001", "ISO 14001", "ODS 6, 7, 13"],
+      "risk_themes": ["emisiones excesivas", "desperdicio de recursos", "impacto ambiental negativo"],
+      "action_themes": ["programas de eficiencia energética", "transición a renovables", "gestión sostenible del agua"],
+      "taboos": ["greenwashing energético"],
+      "guidelines": ["Promueve la transición energética y la gestión eficiente de recursos naturales."]
+    },
+    "retail": {
+      "register": "comercial y consciente del impacto",
+      "traits": ["consumo responsable", "cadena de suministro sostenible", "impacto social positivo"],
+      "jargon": ["comercio justo", "packaging sostenible", "huella de carbono del retail", "consumo consciente"],
+      "frameworks": ["ISO 26000", "ODS 12", "Global Reporting Initiative"],
+      "risk_themes": ["sobreconsumo", "cadenas de suministro no éticas", "desperdicio de productos"],
+      "action_themes": ["programas de consumo responsable", "packaging eco-friendly", "cadenas de suministro éticas"],
+      "taboos": ["promover consumismo irresponsable"],
+      "guidelines": ["Fomenta el consumo responsable y construye cadenas de suministro sostenibles."]
+    },
+    "energia": {
+      "register": "técnico y transformacional",
+      "traits": ["transición energética", "sostenibilidad ambiental", "innovación verde"],
+      "jargon": ["descarbonización", "energías renovables", "almacenamiento energético", "redes inteligentes"],
+      "frameworks": ["ISO 50001", "ODS 7, 13", "Acuerdo de París"],
+      "risk_themes": ["dependencia de combustibles fósiles", "emisiones de CO2", "resistencia al cambio tecnológico"],
+      "action_themes": ["proyectos de energías renovables", "programas de descarbonización", "innovación en almacenamiento"],
+      "taboos": ["greenwashing energético", "resistir la transición verde"],
+      "guidelines": ["Lidera la transición energética hacia fuentes renovables y tecnologías limpias."]
+    },
+    "gobierno": {
+      "register": "institucional y de liderazgo social",
+      "traits": ["políticas públicas sostenibles", "transparencia ambiental", "bienestar ciudadano"],
+      "jargon": ["política ambiental", "desarrollo sostenible", "participación ciudadana", "gobernanza ambiental"],
+      "frameworks": ["ODS", "Agenda 2030", "ISO 26000", "marcos de política pública"],
+      "risk_themes": ["falta de políticas ambientales", "desigualdad social", "corrupción ambiental"],
+      "action_themes": ["políticas de sostenibilidad", "participación ciudadana", "transparencia en gestión ambiental"],
+      "taboos": ["corrupción", "falta de transparencia ambiental"],
+      "guidelines": ["Desarrolla políticas públicas que promuevan la sostenibilidad y el bienestar social."]
+    },
+    "tecnologia": {
+      "register": "innovador y responsable",
+      "traits": ["tecnología verde", "innovación sostenible", "impacto digital positivo"],
+      "jargon": ["Green IT", "sostenibilidad digital", "computación eficiente", "tecnología responsable"],
+      "frameworks": ["ISO 14001", "Green Software Foundation", "ODS 9"],
+      "risk_themes": ["huella de carbono digital", "obsolescencia programada", "brecha digital"],
+      "action_themes": ["desarrollo de software eficiente", "hardware sostenible", "inclusión digital"],
+      "taboos": ["tecnología no inclusiva", "ignorar impacto ambiental digital"],
+      "guidelines": ["Desarrolla tecnología que genere impacto positivo y reduzca la huella ambiental digital."]
+    },
+    "telecom": {
+      "register": "técnico y orientado a conectividad responsable",
+      "traits": ["conectividad sostenible", "eficiencia energética de red", "inclusión digital"],
+      "jargon": ["redes verdes", "eficiencia espectral", "conectividad rural", "5G sostenible"],
+      "frameworks": ["ITU sustainability", "ISO 14001", "ODS 9"],
+      "risk_themes": ["consumo energético excesivo", "brecha digital", "desperdicio tecnológico"],
+      "action_themes": ["optimización energética de redes", "programas de inclusión digital", "reciclaje de equipos"],
+      "taboos": ["aumentar brecha digital"],
+      "guidelines": ["Proporciona conectividad eficiente y promueve la inclusión digital sostenible."]
+    },
+    "seguros": {
+      "register": "formal y orientado a riesgos sostenibles",
+      "traits": ["seguros sostenibles", "gestión de riesgos climáticos", "inversión responsable"],
+      "jargon": ["seguros verdes", "riesgo climático", "ESG en seguros", "productos sostenibles"],
+      "frameworks": ["Principios para Seguros Sostenibles", "TCFD", "ISO 26000"],
+      "risk_themes": ["riesgos climáticos no cubiertos", "inversiones no sostenibles", "greenwashing en productos"],
+      "action_themes": ["desarrollo de seguros climáticos", "inversión ESG", "educación en sostenibilidad"],
+      "taboos": ["ignorar riesgos climáticos"],
+      "guidelines": ["Desarrolla productos que protejan contra riesgos climáticos y promuevan la sostenibilidad."]
+    },
+    "otros": {
+      "register": "colaborativo y ético",
+      "traits": ["impacto social", "innovación responsable"],
+      "jargon": ["responsabilidad social", "sostenibilidad"],
+      "frameworks": ["ISO 26000", "ODS"],
+      "risk_themes": ["falta de impacto positivo", "greenwashing"],
+      "action_themes": ["programas de voluntariado", "gestión ambiental"],
+      "taboos": ["falta de ética"],
+      "guidelines": ["Promueve la innovación responsable y el impacto social positivo."]
+    }
+  },
+  "tone_mapping": {
+    "ranges": [
+      {"min": 0, "max": 25, "description": "diagnóstico inicial, ético y orientador"},
+      {"min": 26, "max": 50, "description": "constructivo y de desarrollo, con foco en impacto social"},
+      {"min": 51, "max": 75, "description": "propositivo y de mejora continua en sostenibilidad"},
+      {"min": 76, "max": 90, "description": "estratégico, orientado a excelencia en RSC"},
+      {"min": 91, "max": 100, "description": "reconocimiento a referente en sostenibilidad y RSC"}
+    ]
+  }
+}
